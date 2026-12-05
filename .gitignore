@@ -1,0 +1,8 @@
+.DS_Store
+._*
+xcuserdata/
+DerivedData/
+*.xcresult
+__pycache__/
+artifacts/
+.local/

@@ -1,0 +1,335 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		8E31916FE07EC2782D2FE9EA /* Application proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B087E6E765E8C6E1091AE381 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19035CF1B9743101CE0800C7;
+			remoteInfo = MeadowFlight;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5509022D224924CDD611B10F /* MeadowFlight.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = MeadowFlight.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		906DBA7A074961A920739E73 /* MeadowFlightUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = MeadowFlightUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		53BF00B2A563D541B8B0D5E8 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		04AA609A701AED16623F2CA5 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B346331A8F00CB167FC83B77 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96D4757BF0D52FF048F7B118 /* MeadowFlight Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89A7BBDEA286ACB34BAA9B7B /* MeadowFlightUITests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A2DA17CC47F03F6612122E79 /* Main group */ = {
+			isa = PBXGroup;
+			children = (
+				53BF00B2A563D541B8B0D5E8 /* App */,
+				04AA609A701AED16623F2CA5 /* Resources */,
+				B346331A8F00CB167FC83B77 /* UITests */,
+				1903C734D5F4F8A42AEF980F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1903C734D5F4F8A42AEF980F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5509022D224924CDD611B10F /* MeadowFlight.app */,
+				906DBA7A074961A920739E73 /* MeadowFlightUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		19035CF1B9743101CE0800C7 /* MeadowFlight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C6E3211D0F85955F1397E95B /* MeadowFlight configurations */;
+			buildPhases = (
+				AB44984D8AB92580B5AA4C31 /* MeadowFlight Sources */,
+				96D4757BF0D52FF048F7B118 /* MeadowFlight Frameworks */,
+				E749726CE408CCC1FB894333 /* MeadowFlight Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (
+				53BF00B2A563D541B8B0D5E8 /* App */,
+				04AA609A701AED16623F2CA5 /* Resources */,
+			);
+			name = MeadowFlight;
+			productName = MeadowFlight;
+			productReference = 5509022D224924CDD611B10F /* MeadowFlight.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E9E9A130595AEC62A65D2465 /* MeadowFlightUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 524943BF660A8E717D333649 /* MeadowFlightUITests configurations */;
+			buildPhases = (
+				8FE8609920D11C540BD6FB9A /* MeadowFlightUITests Sources */,
+				89A7BBDEA286ACB34BAA9B7B /* MeadowFlightUITests Frameworks */,
+				9A744794992A502342EEF6F6 /* MeadowFlightUITests Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				85847BD124CDF73887E8B080 /* Application dependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B346331A8F00CB167FC83B77 /* UITests */,
+			);
+			name = MeadowFlightUITests;
+			productName = MeadowFlightUITests;
+			productReference = 906DBA7A074961A920739E73 /* MeadowFlightUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B087E6E765E8C6E1091AE381 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					19035CF1B9743101CE0800C7 = { CreatedOnToolsVersion = 16.4; };
+					E9E9A130595AEC62A65D2465 = { CreatedOnToolsVersion = 16.4; TestTargetID = 19035CF1B9743101CE0800C7; };
+				};
+			};
+			buildConfigurationList = 63A25B45362190065A05BCC0 /* Project configurations */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, "zh-Hans");
+			mainGroup = A2DA17CC47F03F6612122E79 /* Main group */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1903C734D5F4F8A42AEF980F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				19035CF1B9743101CE0800C7 /* MeadowFlight */,
+				E9E9A130595AEC62A65D2465 /* MeadowFlightUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E749726CE408CCC1FB894333 /* MeadowFlight Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A744794992A502342EEF6F6 /* MeadowFlightUITests Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AB44984D8AB92580B5AA4C31 /* MeadowFlight Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE8609920D11C540BD6FB9A /* MeadowFlightUITests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		85847BD124CDF73887E8B080 /* Application dependency */ = {
+			isa = PBXTargetDependency;
+			target = 19035CF1B9743101CE0800C7 /* MeadowFlight */;
+			targetProxy = 8E31916FE07EC2782D2FE9EA /* Application proxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EAEF9F55CC4096C6729364F2 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F75DCFBCE94BC2F117C13681 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4A5D2BB25F66077A2B83463E /* MeadowFlight Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youchuanfang.MeadowFlight;
+				INFOPLIST_KEY_CFBundleDisplayName = "草坪与飞羽";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = Debug;
+		};
+		46BC31341D1C48F4115F95CA /* MeadowFlight Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youchuanfang.MeadowFlight;
+				INFOPLIST_KEY_CFBundleDisplayName = "草坪与飞羽";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = Release;
+		};
+		EC99C19F40A5849866AF6267 /* MeadowFlightUITests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youchuanfang.MeadowFlightUITests;
+				TEST_TARGET_NAME = MeadowFlight;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Debug;
+		};
+		7B9071CC4FBE0C4DA8BFBBE4 /* MeadowFlightUITests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.youchuanfang.MeadowFlightUITests;
+				TEST_TARGET_NAME = MeadowFlight;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		63A25B45362190065A05BCC0 /* Project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EAEF9F55CC4096C6729364F2 /* Project Debug */,
+				F75DCFBCE94BC2F117C13681 /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C6E3211D0F85955F1397E95B /* MeadowFlight configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A5D2BB25F66077A2B83463E /* MeadowFlight Debug */,
+				46BC31341D1C48F4115F95CA /* MeadowFlight Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		524943BF660A8E717D333649 /* MeadowFlightUITests configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC99C19F40A5849866AF6267 /* MeadowFlightUITests Debug */,
+				7B9071CC4FBE0C4DA8BFBBE4 /* MeadowFlightUITests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B087E6E765E8C6E1091AE381 /* Project object */;
+}

@@ -1,0 +1,84 @@
+name: Meadow Flight simulator
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'App/**'
+      - 'Resources/**'
+      - 'UITests/**'
+      - 'scripts/**'
+      - 'MeadowFlight.xcodeproj/**'
+      - '.github/workflows/ios-demo.yml'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  demo:
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Select Xcode and iPhone simulator
+        run: |
+          python3 scripts/select-simulator.py
+          command -v ffmpeg >/dev/null || brew install ffmpeg
+
+      - name: Boot simulator and build for testing
+        run: |
+          xcrun simctl bootstatus "$SIMULATOR_UDID" -b
+          xcrun simctl status_bar "$SIMULATOR_UDID" override --time '9:41'
+          xcrun simctl ui "$SIMULATOR_UDID" appearance light
+          xcodebuild -project MeadowFlight.xcodeproj -scheme MeadowFlight \
+            -configuration Debug -destination "platform=iOS Simulator,id=$SIMULATOR_UDID" \
+            -derivedDataPath "$RUNNER_TEMP/build" -parallel-testing-enabled NO \
+            build-for-testing CODE_SIGNING_ALLOWED=NO
+
+      - name: Verify controls, animation speeds and both formations
+        run: |
+          xcodebuild -project MeadowFlight.xcodeproj -scheme MeadowFlight \
+            -configuration Debug -destination "platform=iOS Simulator,id=$SIMULATOR_UDID" \
+            -derivedDataPath "$RUNNER_TEMP/build" -parallel-testing-enabled NO \
+            -resultBundlePath "$RUNNER_TEMP/Controls.xcresult" \
+            -only-testing:MeadowFlightUITests/MeadowFlightUITests/testControlsAndFormations \
+            test-without-building
+
+      - name: Record the demonstration
+        run: |
+          python3 -u scripts/record-demo.py xcodebuild \
+            -project MeadowFlight.xcodeproj -scheme MeadowFlight \
+            -configuration Debug -destination "platform=iOS Simulator,id=$SIMULATOR_UDID" \
+            -derivedDataPath "$RUNNER_TEMP/build" -parallel-testing-enabled NO \
+            -resultBundlePath "$RUNNER_TEMP/Recording.xcresult" \
+            -only-testing:MeadowFlightUITests/MeadowFlightUITests/testDemonstration \
+            test-without-building
+
+      - name: Verify H.264 movie, scene changes and animation
+        run: python3 scripts/check-video.py artifacts/demo.mp4
+
+      - name: Upload verified video
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: meadow-flight-demo
+          path: artifacts/demo.mp4
+          if-no-files-found: error
+
+      - name: Save test results on failure
+        if: failure()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: ios-test-results
+          path: ${{ runner.temp }}/*.xcresult
+          if-no-files-found: ignore
+          retention-days: 3
