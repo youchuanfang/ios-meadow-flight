@@ -291,7 +291,7 @@ private final class AnimalStage: UIView {
                           height: max(0, bounds.height - top - 33))
         // Rabbits are bottom-aligned in their transparent hopping frames. Birds flap
         // around their frame centers, so their V formation uses center positions.
-        let x: [CGFloat] = showsBirds ? [0.81, 0.52, 0.52, 0.22, 0.22]
+        let x: [CGFloat] = showsBirds ? [0.82, 0.48, 0.48, 0.175, 0.175]
                                       : [0.33, 0.71, 0.16, 0.50, 0.84]
         let y: [CGFloat] = showsBirds ? [0.50, 0.34, 0.66, 0.17, 0.83]
                                       : [0.96, 0.92, 0.47, 0.40, 0.49]
