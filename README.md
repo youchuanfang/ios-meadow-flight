@@ -10,6 +10,20 @@ iOS 逐帧动画作业。草坪上的五只兔子前后错开，后排三只、�
 
 兔子使用附件中的 20 帧图像，小鸟使用 8 帧。小鸟场景的背景取自指定的 `鸟/origin (8).png`。
 
+## 演示视频
+
+[下载模拟器原片（MP4，约 33 秒，43 MB）](https://github.com/youchuanfang/ios-meadow-flight/releases/download/v1.0.0/demo.mp4)
+
+| 视频位置 | 画面 |
+| --- | --- |
+| 开头至约 5 秒 | 播放两排兔子的同步跳跃，随后用场景开关切到右向 V 字鸟群。 |
+| 约 7、10、13 秒 | 连按两次加号，再按一次减号，读数从 1.00 依次变为 1.33、2.00、1.33 次/秒。 |
+| 约 16 秒 | 滑块拖至最左端，读数降为 0.57 次/秒，小鸟放慢振翅。 |
+| 约 20 秒 | 打开随机速度，鸟群的振翅节奏逐渐错开。 |
+| 约 25、29 秒 | 返回兔子草坪，随后恢复一致速度并暂停。 |
+
+GitHub Actions 在 iOS 18.5 的 iPhone 16 模拟器上完成了队形、调速和场景切换测试。发布的 MP4 直接取自这次录制。[查看运行记录](https://github.com/youchuanfang/ios-meadow-flight/actions/runs/47491468133)
+
 ## 运行
 
 在 Xcode 16 中打开 `MeadowFlight.xcodeproj`，选择 `MeadowFlight` 和 iPhone 模拟器，点击运行。GitHub Actions 也可构建相同工程，由 UI 测试操作控件，录制并上传 `demo.mp4`。
